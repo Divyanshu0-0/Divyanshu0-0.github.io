@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Divyanshu Kumar Sharma | AI/ML Developer, Healthcare AI</title>
+<meta name="description" content="AI/ML developer building explainable healthcare AI: medical imaging with PyTorch and Grad-CAM, plus Python automation used by Ranchi University. Open to internships and entry-level roles.">
+<meta property="og:title" content="Divyanshu Kumar Sharma | AI/ML Developer">
+<meta property="og:description" content="Explainable healthcare AI, medical imaging and Python automation. Open to internships and entry-level roles.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;700&family=Silkscreen:wght@400;700&display=swap">
+<style>
+:root{--bg:#dadada;--card:#e7e7e7;--ink:#0d0d0d;--mute:#4d4d4d;--grid:rgba(13,13,13,.05);--fd:'Pixelify Sans','Courier New',ui-monospace,monospace;--fl:'Silkscreen','Pixelify Sans',ui-monospace,monospace;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg) linear-gradient(var(--grid) 1px,transparent 1px) 0 0/24px 24px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);color:var(--ink);font:18px/1.55 var(--fd);padding-top:env(safe-area-inset-top,0px)}
+a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{text-decoration-style:dashed}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 12px;z-index:50}
+.skip:focus{left:8px}
+.wrap{width:100%;max-width:980px;margin-inline:auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.label{font-family:var(--fl);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+
+.topbar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:3px solid var(--ink)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;padding-block:10px}
+.bar nav{display:flex;gap:18px;align-items:center}
+.bar nav a{text-decoration:none}
+.bar nav a:hover{text-decoration:underline}
+@media(max-width:700px){.bar nav a.n{display:none}}
+
+.btn{font-family:var(--fl);font-size:12px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;display:inline-block;padding:13px 20px;border:3px solid var(--ink);background:var(--bg);color:var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .08s,box-shadow .08s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.sm{padding:7px 12px;box-shadow:3px 3px 0 var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:16px}
+
+.hero{padding-block:clamp(32px,6vw,64px) clamp(24px,4vw,40px)}
+.chip{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--ink);padding:5px 12px;margin:0 0 22px;background:var(--card)}
+.chip i{width:10px;height:10px;background:var(--ink);animation:blink 1.4s steps(1) infinite}
+@keyframes blink{50%{opacity:.15}}
+h1{font-weight:700;font-size:clamp(2.3rem,7vw,4.6rem);line-height:1.02;letter-spacing:-.01em;margin:0 0 20px;text-wrap:balance;max-width:16ch}
+.lede{max-width:62ch;margin:0 0 28px;font-size:1.1rem}
+.facts{list-style:none;margin:clamp(28px,5vw,44px) 0 0;padding:0;display:grid;grid-template-columns:1fr;border:3px solid var(--ink);background:var(--card);box-shadow:6px 6px 0 var(--ink)}
+@media(min-width:760px){.facts{grid-template-columns:repeat(3,1fr)}.facts li+li{border-left:3px dashed var(--ink);border-top:0}}
+.facts li{padding:16px 20px}
+.facts li+li{border-top:3px dashed var(--ink)}
+.facts b{display:block;font-weight:700;font-size:1.1rem}
+.facts span{color:var(--mute)}
+
+section{padding-block:clamp(36px,6vw,72px)}
+.sec-head{margin-bottom:28px}
+h2{font-weight:700;font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.05;margin:0 0 8px;text-wrap:balance}
+.sub{color:var(--mute);margin:0;max-width:58ch}
+
+.grid{display:grid;grid-template-columns:1fr;gap:26px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wide{grid-column:span 2}}
+.card{background:var(--card);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top .label{color:var(--mute)}
+.badge{font-family:var(--fl);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--bg);padding:3px 8px;white-space:nowrap}
+.card h3{font-weight:700;font-size:1.4rem;line-height:1.15;margin:0;text-wrap:balance}
+.card p{margin:0;max-width:66ch}
+.card ul.pts{margin:0;padding-left:20px;max-width:68ch}
+.card ul.pts li+li{margin-top:6px}
+.story{display:grid;gap:0;margin:0;border:2px dashed var(--ink)}
+.story div{padding:12px 14px}
+.story div+div{border-top:2px dashed var(--ink)}
+@media(min-width:760px){.story{grid-template-columns:repeat(3,1fr)}.story div+div{border-top:0;border-left:2px dashed var(--ink)}}
+.story dt{font-family:var(--fl);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.story dd{margin:0}
+.flow{font-family:var(--fl);font-size:12px;letter-spacing:.04em;border:2px dashed var(--ink);padding:8px 12px;overflow-wrap:anywhere}
+.tags{list-style:none;margin:auto 0 0;padding:12px 0 0;display:flex;flex-wrap:wrap;gap:8px;border-top:2px dashed var(--mute)}
+.tags li{font-family:var(--fl);font-size:11px;letter-spacing:.05em;text-transform:uppercase;border:2px solid var(--ink);padding:2px 7px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+
+.panel{border:3px solid var(--ink);background:var(--card);box-shadow:6px 6px 0 var(--ink);padding:clamp(18px,3vw,30px)}
+.rows{margin:0}
+.row{display:grid;gap:4px;padding:13px 0;border-bottom:2px dashed var(--mute)}
+.row:first-child{padding-top:0}
+.row:last-child{border-bottom:0;padding-bottom:0}
+@media(min-width:700px){.row{grid-template-columns:210px minmax(0,1fr);gap:24px;align-items:baseline}}
+.row dt{color:var(--mute)}
+.row dd{margin:0}
+
+.contact .panel{display:grid;gap:18px}
+.contact p{margin:0;max-width:56ch}
+.addr{font-family:var(--fl);font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;overflow-wrap:anywhere}
+.copy{font-family:var(--fl);font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--bg);color:var(--ink);border:2px solid var(--ink);padding:5px 10px;cursor:pointer}
+.copy:hover{background:var(--ink);color:var(--bg)}
+footer{padding-block:22px calc(36px + env(safe-area-inset-bottom,0px));color:var(--mute);border-top:3px solid var(--ink)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
+@media(prefers-reduced-motion:reduce){.chip i{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+@media print{.topbar,.cta,.copy{display:none}body{background:#fff}.card,.panel,.facts{box-shadow:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+
+<div class="topbar"><div class="wrap bar">
+  <span class="label"><b>Divyanshu Kumar Sharma</b></span>
+  <nav class="label" aria-label="Sections">
+    <a class="n" href="#work">Projects</a>
+    <a class="n" href="#experience">Freelance</a>
+    <a class="n" href="#skills">Skills</a>
+    <a class="n" href="#contact">Contact</a>
+    <a class="btn sm solid" href="Divyanshu_Kumar_Sharma_Resume.pdf" download>Resume</a>
+  </nav>
+</div></div>
+
+<header class="wrap hero">
+  <p class="label chip"><i></i>Open to internships and entry-level roles</p>
+  <h1>I build healthcare AI you can verify.</h1>
+  <p class="lede">I am an AI/ML developer focused on medical imaging and computer vision. I build end-to-end systems: data preprocessing, model training, explainability and deployment. My cancer detection pipeline shows why it made each prediction, and my automation tools are used by Ranchi University and freelance clients.</p>
+  <div class="cta">
+    <a class="btn solid" href="Divyanshu_Kumar_Sharma_Resume.pdf" download>Download resume</a>
+    <a class="btn" href="#work">See projects</a>
+    <a class="btn" href="mailto:dvnsh77@gmail.com">Email me</a>
+  </div>
+  <ul class="facts">
+    <li><b>Explainable AI</b><span>Grad-CAM heatmaps, not black-box predictions</span></li>
+    <li><b>Dual pipeline approach</b><span>Deep learning and classical ML compared on the same task</span></li>
+    <li><b>Real-world deployment</b><span>Automation adopted by a university</span></li>
+  </ul>
+</header>
+
+<main id="main">
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Projects</h2>
+        <p class="sub">Healthcare AI first, then the general ML work behind it.</p>
+      </div>
+      <div class="grid">
+        <article class="card wide">
+          <header class="top"><span class="label">Featured &middot; Medical imaging</span><span class="badge">Built</span></header>
+          <h3>Blood Cancer Detection: Deep Learning &amp; Classical ML</h3>
+          <dl class="story">
+            <div><dt>Problem</dt><dd>Clinicians cannot rely on a black-box cancer prediction they cannot check.</dd></div>
+            <div><dt>Approach</dt><dd>A PyTorch CNN on histopathology images, with Grad-CAM heatmaps showing where the model looked.</dd></div>
+            <div><dt>Benchmark</dt><dd>A parallel scikit-learn ensemble on clinical features, compared against the deep model.</dd></div>
+          </dl>
+          <ul class="pts">
+            <li>Built the pipeline with a ResNet-50 backbone, attention gates and stain normalization on public medical imaging datasets.</li>
+            <li>Integrated Grad-CAM so every prediction can be visually verified, addressing the trust gap that limits AI in clinical settings.</li>
+            <li>Benchmarked deep learning against classical ML on the same task.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>PyTorch</li><li>ResNet-50</li><li>Attention gates</li><li>Stain normalization</li><li>Grad-CAM</li><li>scikit-learn</li></ul>
+          <div class="links"><a class="btn sm" href="https://github.com/Divyanshu0-0">View code on GitHub</a></div>
+          <!-- Replace the link above with the direct repo URL, and add accuracy / AUC / F1 numbers here once you have them. -->
+        </article>
+
+        <article class="card">
+          <header class="top"><span class="label">LLM app</span><span class="badge">Prototype</span></header>
+          <h3>MediDiagnose CMS</h3>
+          <ul class="pts">
+            <li>Analyzes patient reports (blood tests, X-rays, CT scans) through the Claude API and returns a structured diagnosis summary.</li>
+            <li>Adds confidence scores and severity ratings so results support, rather than replace, clinical judgment.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Claude API</li><li>Structured output</li></ul>
+        </article>
+
+        <article class="card">
+          <header class="top"><span class="label">Machine learning</span><span class="badge">Built</span></header>
+          <h3>End-to-End ML Pipeline</h3>
+          <ul class="pts">
+            <li>Owned the full ML lifecycle on a real-world dataset: preprocessing, feature engineering, training and evaluation.</li>
+            <li>Turned model outputs into predictive insights that non-technical stakeholders can act on.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>scikit-learn</li></ul>
+        </article>
+
+        <article class="card wide">
+          <header class="top"><span class="label">Medical imaging</span><span class="badge">In progress</span></header>
+          <h3>Chest X-Ray Multi-Disease Classifier</h3>
+          <p>A structured six-week build that flags more than one disease per chest X-ray. Trains on the NIH ChestX-ray14 sample subset in Google Colab, uses Focal Loss for rare findings and Grad-CAM to show where the model looked.</p>
+          <p class="flow">ChestX-ray14 sample &gt; DenseNet-121 &gt; Focal Loss &gt; Grad-CAM &gt; FastAPI + Streamlit</p>
+          <ul class="tags"><li>DenseNet-121</li><li>Focal Loss</li><li>Grad-CAM</li><li>MLflow</li><li>Docker</li><li>FastAPI</li><li>Streamlit</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Freelance experience</h2>
+        <p class="sub">Tools built for real users, not just for practice.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <header class="top"><span class="label">Ranchi University</span><span class="badge">Delivered</span></header>
+          <h3>Admit Card Automation Tool</h3>
+          <ul class="pts">
+            <li>Automates bulk admit card retrieval for an entire student batch from a single CSV file.</li>
+            <li>Replaced a manual, per-student download process with one automated run, adopted for institutional use.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Selenium</li><li>CSV</li></ul>
+        </article>
+        <article class="card">
+          <header class="top"><span class="label">Freelance clients</span><span class="badge">Offering</span></header>
+          <h3>Data Cleaning Toolkit</h3>
+          <ul class="pts">
+            <li>A reusable cleaning script packaged as a client-ready tool that generates reports automatically.</li>
+            <li>Built for non-technical users: fully documented, with no code changes needed.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>Auto reports</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head"><h2>Skills and education</h2></div>
+      <div class="panel">
+        <dl class="rows">
+          <div class="row"><dt class="label">Languages</dt><dd>Python, Java (basic), C++ (basic)</dd></div>
+          <div class="row"><dt class="label">Libraries</dt><dd>PyTorch, scikit-learn, Pandas, NumPy, Selenium</dd></div>
+          <div class="row"><dt class="label">Deep learning</dt><dd>CNNs, ResNet-50, DenseNet-121, transfer learning, attention mechanisms, Explainable AI (Grad-CAM), Focal Loss</dd></div>
+          <div class="row"><dt class="label">Machine learning</dt><dd>Ensemble modeling, feature engineering, model evaluation, data cleaning</dd></div>
+          <div class="row"><dt class="label">Domain and tools</dt><dd>Medical imaging, stain normalization, Git and GitHub, Claude API, HuggingFace (basic)</dd></div>
+          <div class="row"><dt class="label">Deployment</dt><dd>FastAPI, Streamlit, Docker, MLflow, Google Colab</dd></div>
+          <div class="row"><dt class="label">Education</dt><dd>B.Sc. Computer Applications (BSc CA), Ranchi University, in progress</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="panel">
+        <h2>Let us work together</h2>
+        <p>I am looking for an AI/ML internship or entry-level role, and I also take freelance machine learning and data cleaning work. I reply to every email.</p>
+        <p class="addr"><span id="mail">dvnsh77@gmail.com</span> <button class="copy" id="copyMail" type="button">Copy</button></p>
+        <div class="cta">
+          <a class="btn solid" href="Divyanshu_Kumar_Sharma_Resume.pdf" download>Download resume</a>
+          <a class="btn" href="https://linkedin.com/in/divyanshu0-0-">LinkedIn</a>
+          <a class="btn" href="https://github.com/Divyanshu0-0">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap label"><span>Divyanshu Kumar Sharma &middot; 2026</span><span>Ranchi, Jharkhand, India</span></div></footer>
+
+<script>
+(function(){
+  var cb=document.getElementById('copyMail'),el=document.getElementById('mail');
+  cb.addEventListener('click',function(){
+    function sel(){var r=document.createRange();r.selectNodeContents(el);var g=getSelection();g.removeAllRanges();g.addRange(r);cb.textContent='Selected';}
+    try{navigator.clipboard.writeText(el.textContent).then(function(){cb.textContent='Copied';},sel);}catch(e){sel();}
+  });
+})();
+</script>
+</body>
+</html>
